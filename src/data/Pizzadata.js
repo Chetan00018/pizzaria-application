@@ -1,0 +1,147 @@
+const pizzas = [
+  {
+    id: "0001",
+    type: "veg",
+    price: 290,
+    name: "Paneer Tikka",
+    image: "/images/paneertikka.png",
+    description:
+      "This is popular italian pizza flavoured with marinated tikka sauce and paneer",
+    ingredients: [
+      "dough/flour",
+      "pizza saucce",
+      "pizza sauce seasoning",
+      "cheese",
+    ],
+    topping: [
+      "Paneer",
+      "Fried Onion",
+      "Green olive",
+      "Capsicum",
+      "Red peprika",
+    ],
+  },
+  {
+    id: "0002",
+    type: "nonveg",
+    price: 350,
+    name: "Chicken Italiaona",
+    image: "/images/chickenitaliona.png",
+    description:
+      "This is popular italian pizza flavoured with light sugary taste and creamy touch",
+    ingredients: [
+      "deep dish pizza mix",
+      "pizza saucce",
+      "pizza sauce seasoning",
+      "cheese",
+      "sugar and cinnomon blend",
+      "plain butter",
+    ],
+    topping: [
+      "Pepperoni",
+      "Chicken Sausage",
+      "Mushroom",
+      "Capsicum",
+      "Black beans",
+    ],
+  },
+  {
+    id: "0003",
+    type: "veg",
+    price: "310",
+    name: "Veggie Supreme",
+    image: "/images/veggiesumpreme.png",
+    description:
+      "This is popular italian pizza flavoured with crushed garlic, with multiple herbs topped up with sweet corn",
+    ingredients: [
+      "deep dish pizza mix",
+      "pizza saucce",
+      "pizza sauce seasoning",
+      "cheese",
+      "garlic herbs",
+      "flavored butter",
+    ],
+    topping: [
+      "Fried Onion",
+      "Sweet corn",
+      "Mushroom",
+      "Capsicum",
+      "Black olive ",
+    ],
+  },
+  {
+    id: "0004",
+    type: "nonveg",
+    price: "400",
+    name: "Tripple Chicken Feast",
+    image: "/images/tripplechickenfeast.png",
+    description:
+      "This is popular italian pizza flavoured with unique greek dressing topped up with keema and meat ball",
+    ingredients: [
+      "low carb pizza dough",
+      "pizza saucce",
+      "pizza sauce seasoning",
+      "cheese",
+      "greek dressing",
+      "cajun",
+    ],
+    topping: [
+      "Chicken keema",
+      "Fried Onion",
+      "Chicken Meat ball",
+      "Capsicum",
+      "Sweet corn",
+    ],
+  },
+  {
+    id: "0005",
+    type: "nonveg",
+    price: "625",
+    name: "Ultimate Chicken",
+    image: "/images/ultimatechicken.png",
+    description:
+      "This is popular italian pizza flavoured with BBA sauce, flavored butter. it has spongy base which gives unique taste with multiple toppings",
+    ingredients: [
+      "deep dish pizza mix",
+      "pizza saucce",
+      "pizza sauce seasoning",
+      "cheese",
+      "BBQ sauce",
+      "cajun",
+      "flavored butter",
+    ],
+    topping: [
+      "Pepperoni",
+      "Fried Onion",
+      "Chicken Meat ball",
+      "Chicken Sausage",
+      "Chicken keema",
+    ],
+  },
+  {
+    id: "0006",
+    type: "nonveg",
+    price: "400",
+    name: "Tripple Chicken Feast",
+    image: "/images/tripplechickenfeast.png",
+    description:
+      "This is popular italian pizza flavoured with unique greek dressing topped up with keema and meat ball",
+    ingredients: [
+      "low carb pizza dough",
+      "pizza saucce",
+      "pizza sauce seasoning",
+      "cheese",
+      "greek dressing",
+      "cajun",
+    ],
+    topping: [
+      "Chicken keema",
+      "Fried Onion",
+      "Chicken Meat ball",
+      "Capsicum",
+      "Sweet corn",
+    ],
+  },
+];
+
+export default pizzas;

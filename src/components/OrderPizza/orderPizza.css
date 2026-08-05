@@ -1,0 +1,173 @@
+.order-container {
+  width: 90%;
+  max-width: 1400px;
+  margin: 30px auto;
+}
+
+.pizza-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.pizza-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 22px;
+
+  background: #fff;
+  border: 1px solid #d9d9d9;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  padding: 10px;
+}
+
+.left-section {
+  width: 24%;
+}
+
+.left-section h2 {
+  font-size: 1.8rem;
+
+  color: #2d3a55;
+  margin-bottom: 20px;
+}
+
+.type-box {
+  width: 24px;
+  height: 26px;
+  margin-bottom: 18px;
+}
+
+.veg {
+  background: green;
+}
+
+.nonveg {
+  background: red;
+}
+
+.price {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2d3a55;
+}
+
+.middle-section {
+  width: 60%;
+}
+
+.description {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.middle-section h4 {
+  margin: 12px 0 6px;
+  font-size: 18px;
+  color: #333;
+}
+
+.middle-section p {
+  font-size: 17px;
+  color: #555;
+  line-height: 1.8;
+}
+
+.right-section {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.right-section img {
+  width: 180px;
+  height: 160px;
+
+  object-fit: contain;
+  border-radius: 5px;
+}
+
+.add-btn {
+  width: 180px;
+  height: 45px;
+  margin-top: 20px;
+  background: #f5a623;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background: #dd9100;
+}
+
+.customize-link {
+  width: 180px;
+  height: 45px;
+
+  margin-top: 12px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #84b8a0;
+  color: white;
+
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.customize-link:hover {
+  background: #157347;
+}
+
+@media (max-width: 1100px) {
+  .pizza-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .pizza-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .left-section,
+  .middle-section,
+  .right-section {
+    width: 100%;
+  }
+
+  .left-section h2 {
+    font-size: 2.2rem;
+  }
+
+  .price {
+    font-size: 2rem;
+  }
+
+  .middle-section {
+    text-align: center;
+  }
+
+  .right-section img {
+    width: 250px;
+    height: 190px;
+  }
+
+  .add-btn,
+  .customize-link {
+    width: 220px;
+  }
+}

@@ -1,0 +1,212 @@
+
+
+.build-container {
+  width: 100%;
+  min-height: 100vh;
+  background: #f4f4f4;
+  padding: 40px 20px;
+
+  display: flex;
+  justify-content: center;
+}
+
+.build-card {
+  width: 100%;
+  max-width: 1000px;
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 5px 18px rgba(0,0,0,.15);
+}
+
+.build-card h1 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 10px;
+  font-size: 36px;
+}
+
+.description {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 17px;
+}
+
+
+
+.ingredient-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ingredient-table th {
+  background: #111;
+  color: white;
+  padding: 14px;
+  font-size: 18px;
+}
+
+.ingredient-table td {
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+  padding: 16px;
+  font-size: 17px;
+}
+
+.ingredient-table tr:hover {
+  background: #fafafa;
+}
+
+.ingredient-image {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+
+
+input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+}
+
+
+
+.total-section {
+  margin-top: 35px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.total-section h2 {
+  color: #222;
+  font-size: 28px;
+}
+
+.build-btn {
+  border: none;
+  background: orange;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: .3s;
+}
+
+.build-btn:hover {
+  background: #d98c00;
+}
+
+
+
+@media (max-width:900px){
+
+.build-card{
+    padding:20px;
+}
+
+.build-card h1{
+    font-size:30px;
+}
+
+.total-section{
+    flex-direction:column;
+    gap:20px;
+}
+
+}
+
+
+@media(max-width:768px){
+
+.build-container{
+    padding:20px 10px;
+}
+
+.build-card{
+    padding:15px;
+}
+
+.build-card h1{
+    font-size:26px;
+}
+
+.description{
+    font-size:15px;
+}
+
+
+
+.ingredient-table,
+.ingredient-table thead,
+.ingredient-table tbody,
+.ingredient-table th,
+.ingredient-table td,
+.ingredient-table tr{
+    display:block;
+}
+
+.ingredient-table thead{
+    display:none;
+}
+
+.ingredient-table tr{
+    background:#fff;
+    border:1px solid #ddd;
+    border-radius:8px;
+    margin-bottom:20px;
+    padding:15px;
+}
+
+.ingredient-table td{
+    border:none;
+    text-align:right;
+    padding:10px;
+    position:relative;
+}
+
+.ingredient-table td:nth-child(1){
+    text-align:center;
+}
+
+.ingredient-table td:nth-child(2)::before{
+    content:"Ingredient";
+    position:absolute;
+    left:10px;
+    font-weight:bold;
+}
+
+.ingredient-table td:nth-child(3)::before{
+    content:"Price";
+    position:absolute;
+    left:10px;
+    font-weight:bold;
+}
+
+.ingredient-table td:nth-child(4)::before{
+    content:"Add";
+    position:absolute;
+    left:10px;
+    font-weight:bold;
+}
+
+.ingredient-image{
+    width:80px;
+    height:80px;
+}
+
+.total-section h2{
+    font-size:22px;
+}
+
+.build-btn{
+    width:100%;
+}
+
+}
